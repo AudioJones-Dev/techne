@@ -1,0 +1,27 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N7",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/config.ts": [
+        "stripe.api_key = process.env.KEY"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/config.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

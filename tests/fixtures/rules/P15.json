@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-idempotency-contract": [
+        "I2"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-idempotency-contract"
+    ],
+    "truncated": false
+  },
+  "id": "P15",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/webhooks/stripe.ts": [
+        "await db.insert(events).values(e)"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/webhooks/stripe.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

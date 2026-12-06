@@ -1,0 +1,27 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N12",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      ".github/workflows/ci.yml": [
+        "retries: 3"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      ".github/workflows/ci.yml"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

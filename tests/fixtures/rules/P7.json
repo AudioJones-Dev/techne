@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-safe-migration": [
+        "M2"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-safe-migration"
+    ],
+    "truncated": false
+  },
+  "id": "P7",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "prisma/schema.prisma": [
+        "  status String"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "prisma/schema.prisma"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [
+      "techne-safe-migration"
+    ],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N1",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "db/seeds/orders.sql": [
+        "INSERT INTO orders VALUES (1);"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "db/seeds/orders.sql"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

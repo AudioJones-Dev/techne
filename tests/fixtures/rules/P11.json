@@ -1,0 +1,35 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-idempotency-contract": [
+        "I1",
+        "I3"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-idempotency-contract"
+    ],
+    "truncated": false
+  },
+  "id": "P11",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/billing/charge.ts": [
+        "await withRetry(() =>",
+        "  stripe.charges.create({ amount })"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/billing/charge.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

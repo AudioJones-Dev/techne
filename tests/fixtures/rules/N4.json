@@ -1,0 +1,28 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N4",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/server.ts": [
+        "// retry",
+        "res.send(body)"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/server.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

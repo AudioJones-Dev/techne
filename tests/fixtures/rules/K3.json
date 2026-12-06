@@ -1,0 +1,34 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-idempotency-contract": [
+        "I1"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-idempotency-contract"
+    ],
+    "truncated": false
+  },
+  "id": "K3",
+  "kind": "known-false-positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/s3.ts": [
+        "const retries = 2",
+        "client.send(new GetObjectCommand({"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/s3.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

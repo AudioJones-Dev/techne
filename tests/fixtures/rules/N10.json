@@ -1,0 +1,31 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [
+      "techne-idempotency-contract",
+      "techne-query-performance",
+      "techne-safe-migration"
+    ],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N10",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "docs/backfill-plan.md": [
+        "# Backfill plan"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "docs/backfill-plan.md"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

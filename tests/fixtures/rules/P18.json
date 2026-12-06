@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-query-performance": [
+        "Q6"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-query-performance"
+    ],
+    "truncated": false
+  },
+  "id": "P18",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/report.ts": [
+        "for (const u of users) { const o = await prisma.order.findMany({"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/report.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

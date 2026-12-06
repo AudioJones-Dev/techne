@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-safe-migration": [
+        "M3"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-safe-migration"
+    ],
+    "truncated": false
+  },
+  "id": "P6",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "Data/Migrations/20261205_Init.cs": [
+        "migrationBuilder.AddColumn<string>("
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "Data/Migrations/20261205_Init.cs"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

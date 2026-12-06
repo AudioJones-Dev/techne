@@ -1,0 +1,41 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-query-performance": [
+        "Q3"
+      ],
+      "techne-safe-migration": [
+        "M1"
+      ]
+    },
+    "paths_count": 2,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-safe-migration",
+      "techne-query-performance"
+    ],
+    "truncated": false
+  },
+  "id": "P17",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "db/migrations/0052.sql": [
+        "ALTER TABLE t ADD d int;"
+      ],
+      "ops/reindex.sql": [
+        "REINDEX INDEX i;"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "db/migrations/0052.sql",
+      "ops/reindex.sql"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

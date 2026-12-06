@@ -1,0 +1,79 @@
+{
+  "schema": "techne.triggers/1",
+  "skill": "techne-idempotency-contract",
+  "exclude_if_only": [
+    "**/*.md",
+    "docs/**",
+    "**/{test,tests,__tests__,spec}/**",
+    "**/*.{test,spec}.*",
+    "**/*_test.*",
+    "**/{package-lock.json,yarn.lock,pnpm-lock.yaml,poetry.lock,Cargo.lock,go.sum,Gemfile.lock}"
+  ],
+  "rules": [
+    {
+      "id": "I1",
+      "why": "Retry and a server-side effect added in the same file",
+      "paths": [
+        "**/*.{ts,js,mjs,cjs,py,go,rb,java,kt,cs}"
+      ],
+      "paths_not": [
+        "**/{test,tests,__tests__,spec}/**",
+        "**/*.{test,spec}.*",
+        "**/*_test.*",
+        "**/test_*.py"
+      ],
+      "lines": [
+        "(?i)\\bretr(y|ies|ying|yable)\\b|\\bbackoff\\b|@Retryable|WaitAndRetry|\\bwithRetry\\b|\\bp-retry\\b|\\btenacity\\b|max_?retries|retry_?policy",
+        "(?i:\\b(INSERT\\s+INTO|UPDATE\\s+[\\w.\"]+\\s+SET)\\b)|\\.(insert|upsert|save|create|update)(One|Many|All)?\\s*\\(|\\.(charge|refund|transfer|publish|enqueue|sendMessage|sendEmail|send_email)\\w*\\s*\\(|\\bnew\\s+\\w+Command\\s*\\("
+      ]
+    },
+    {
+      "id": "I2",
+      "why": "Handler, consumer, job or activity file gains a server-side effect",
+      "paths": [
+        "**/{webhook,webhooks,consumer,consumers,handlers,workers,jobs,queues,subscribers,activities,listeners}/**/*.{ts,js,mjs,cjs,py,go,rb,java,kt,cs}"
+      ],
+      "paths_not": [
+        "**/{test,tests,__tests__,spec}/**",
+        "**/*.{test,spec}.*",
+        "**/*_test.*",
+        "**/test_*.py"
+      ],
+      "lines": [
+        "(?i:\\b(INSERT\\s+INTO|UPDATE\\s+[\\w.\"]+\\s+SET)\\b)|\\.(insert|upsert|save|create|update)(One|Many|All)?\\s*\\(|\\.(charge|refund|transfer|publish|enqueue|sendMessage|sendEmail|send_email)\\w*\\s*\\(|\\bnew\\s+\\w+Command\\s*\\("
+      ]
+    },
+    {
+      "id": "I3",
+      "why": "Payment object created",
+      "paths": [
+        "**/*.{ts,js,mjs,cjs,py,go,rb,java,kt,cs}"
+      ],
+      "paths_not": [
+        "**/{test,tests,__tests__,spec}/**",
+        "**/*.{test,spec}.*",
+        "**/*_test.*",
+        "**/test_*.py"
+      ],
+      "lines": [
+        "\\.(paymentIntents|charges|refunds|transfers|payouts)\\.create\\s*\\("
+      ]
+    },
+    {
+      "id": "I4",
+      "why": "Existing idempotency contract touched",
+      "paths": [
+        "**/*.{ts,js,mjs,cjs,py,go,rb,java,kt,cs,sql}"
+      ],
+      "paths_not": [
+        "**/{test,tests,__tests__,spec}/**",
+        "**/*.{test,spec}.*",
+        "**/*_test.*",
+        "**/test_*.py"
+      ],
+      "lines": [
+        "(?i)\\bidempotency[-_ ]?key|\\bprocessed_(events|messages)\\b"
+      ]
+    }
+  ]
+}

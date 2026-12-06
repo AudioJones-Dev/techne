@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-safe-migration": [
+        "M3"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-safe-migration"
+    ],
+    "truncated": false
+  },
+  "id": "P4",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "app/migrations/0007_status.py": [
+        "        migrations.AddField("
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "app/migrations/0007_status.py"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

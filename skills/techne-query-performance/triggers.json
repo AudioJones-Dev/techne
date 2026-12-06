@@ -1,0 +1,41 @@
+{
+  "schema": "techne.triggers/1",
+  "skill": "techne-query-performance",
+  "exclude_if_only": [
+    "**/*.md",
+    "docs/**"
+  ],
+  "rules": [
+    {
+      "id": "Q3",
+      "why": "Index DDL in a SQL file outside migrations",
+      "paths": [
+        "**/*.sql"
+      ],
+      "paths_not": [
+        "**/{migrations,Migrations,migration,migrate}/**",
+        "**/alembic/versions/**",
+        "**/{drizzle,flyway,liquibase}/**"
+      ],
+      "lines": [
+        "(?i)\\b(CREATE\\s+(UNIQUE\\s+)?INDEX|DROP\\s+INDEX|REINDEX)\\b"
+      ]
+    },
+    {
+      "id": "Q6",
+      "why": "ORM query call on the same line as a loop (single-line heuristic)",
+      "paths": [
+        "**/*.{ts,js,mjs,cjs,py,rb}"
+      ],
+      "paths_not": [
+        "**/{test,tests,__tests__,spec}/**",
+        "**/*.{test,spec}.*",
+        "**/*_test.*",
+        "**/test_*.py"
+      ],
+      "lines": [
+        "\\b(for|forEach|map)\\b.*\\b(findOne|findMany|findAll|findFirst|findUnique|findByPk|objects\\.get|objects\\.filter|where)\\s*\\("
+      ]
+    }
+  ]
+}

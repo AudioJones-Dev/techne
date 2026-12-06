@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-safe-migration": [
+        "M1"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-safe-migration"
+    ],
+    "truncated": false
+  },
+  "id": "N11",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "db/migrations/0053.sql": [
+        "CREATE INDEX CONCURRENTLY i ON t(c);"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "db/migrations/0053.sql"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

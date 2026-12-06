@@ -1,0 +1,27 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N14",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "queries/top_customers.sql": [
+        "SELECT id FROM customers ORDER BY spend DESC LIMIT 10;"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "queries/top_customers.sql"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

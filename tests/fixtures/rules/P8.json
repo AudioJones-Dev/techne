@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-safe-migration": [
+        "M4"
+      ]
+    },
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-safe-migration"
+    ],
+    "truncated": false
+  },
+  "id": "P8",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "scripts/backfill_status.py": [
+        "import db"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "scripts/backfill_status.py"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

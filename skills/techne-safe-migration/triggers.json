@@ -1,0 +1,70 @@
+{
+  "schema": "techne.triggers/1",
+  "skill": "techne-safe-migration",
+  "exclude_if_only": [
+    "**/{seeds,seed,fixtures,__fixtures__,testdata}/**",
+    "**/*.md",
+    "docs/**"
+  ],
+  "rules": [
+    {
+      "id": "M1",
+      "why": "DDL added in a migration path",
+      "paths": [
+        "**/{migrations,Migrations,migration,migrate}/**",
+        "**/alembic/versions/**",
+        "**/{drizzle,flyway,liquibase}/**"
+      ],
+      "paths_not": [],
+      "lines": [
+        "(?i)\\b(ALTER\\s+TABLE|DROP\\s+(TABLE|COLUMN|INDEX|CONSTRAINT)|CREATE\\s+(UNIQUE\\s+)?INDEX|CREATE\\s+TABLE|TRUNCATE|RENAME\\s+(COLUMN|TO))\\b"
+      ]
+    },
+    {
+      "id": "M2",
+      "why": "Declarative schema file changed",
+      "paths": [
+        "**/{schema.prisma,structure.sql,schema.rb,schema.sql}"
+      ],
+      "paths_not": [],
+      "lines": []
+    },
+    {
+      "id": "M3",
+      "why": "ORM migration operation added in code",
+      "paths": [
+        "**/*.{py,rb,ts,js,mjs,cjs,cs,java,kt,go}"
+      ],
+      "paths_not": [
+        "**/{test,tests,__tests__,spec}/**",
+        "**/*.{test,spec}.*",
+        "**/*_test.*",
+        "**/test_*.py"
+      ],
+      "lines": [
+        "\\b(op\\.(add_column|drop_column|alter_column|create_index|drop_index|create_table|drop_table)|(add|remove|change|rename)_column|add_index|(add|remove|change|drop|rename|alter)Column|(create|drop)(Index|Table)|migrations\\.(AddField|RemoveField|AlterField|RenameField|AddIndex|RemoveIndex|CreateModel|DeleteModel)|migrationBuilder\\.\\w+)\\b"
+      ]
+    },
+    {
+      "id": "M4",
+      "why": "Backfill script changed",
+      "paths": [
+        "**/*backfill*.{sql,py,rb,ts,js,go}"
+      ],
+      "paths_not": [],
+      "lines": []
+    },
+    {
+      "id": "M5",
+      "why": "Bulk UPDATE inside a migration",
+      "paths": [
+        "**/{migrations,Migrations,migration,migrate}/**",
+        "**/alembic/versions/**"
+      ],
+      "paths_not": [],
+      "lines": [
+        "(?i)\\bUPDATE\\s+[\\w.\"]+\\s+SET\\b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {
+      "techne-idempotency-contract": [
+        "I1",
+        "I2",
+        "I4"
+      ],
+      "techne-safe-migration": [
+        "M1"
+      ]
+    },
+    "paths_count": 2,
+    "schema": "techne.trigger-result/1",
+    "selected": [
+      "techne-idempotency-contract",
+      "techne-safe-migration"
+    ],
+    "truncated": false
+  },
+  "id": "P10",
+  "kind": "positive",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "db/migrations/0050.sql": [
+        "CREATE TABLE processed_events (id text primary key);"
+      ],
+      "src/webhooks/stripe.ts": [
+        "await withRetry(() => db.insert(events).values(e))"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "db/migrations/0050.sql",
+      "src/webhooks/stripe.ts"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

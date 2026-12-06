@@ -1,0 +1,28 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N3",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "src/components/RetryButton.tsx": [
+        "<button>Retry</button>",
+        "document.createElement('div')"
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "src/components/RetryButton.tsx"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}

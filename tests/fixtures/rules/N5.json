@@ -1,0 +1,30 @@
+{
+  "expected": {
+    "base": "0000000000000000000000000000000000000000",
+    "excluded": [
+      "techne-idempotency-contract"
+    ],
+    "matched": {},
+    "paths_count": 1,
+    "schema": "techne.trigger-result/1",
+    "selected": [],
+    "truncated": false
+  },
+  "id": "N5",
+  "kind": "negative",
+  "source": "docs/design/PILOT-SKILLS.md section 4",
+  "state": {
+    "added": {
+      "package-lock.json": [
+        "\"update-browserslist-db\": \"1.0.0\",",
+        "\"p-retry\": \"6.0.0\","
+      ]
+    },
+    "base": "0000000000000000000000000000000000000000",
+    "paths": [
+      "package-lock.json"
+    ],
+    "schema": "techne.state/1",
+    "truncated": false
+  }
+}
