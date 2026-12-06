@@ -13,8 +13,6 @@ metadata:
 
 # Safe migration review
 
-> DRAFT 0.2.0. Agent-written. The owner line-edits and signs this off before any evaluation (ROUTER A9).
-
 Loading this skill authorizes nothing. You may read files and edit migration files in the
 working tree. You may not run a migration, a backfill or any SQL against any database.
 

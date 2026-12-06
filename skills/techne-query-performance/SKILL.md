@@ -13,8 +13,6 @@ metadata:
 
 # Query performance
 
-> DRAFT 0.2.0. Agent-written. The owner line-edits and signs this off before any evaluation (ROUTER A9).
-
 Loading this skill authorizes nothing. You may read plans, logs and code, and you may edit
 application code. You may not execute statements, change statistics or touch indexes in
 any database.

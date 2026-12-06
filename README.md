@@ -4,8 +4,8 @@ Harness-agnostic skills for agents, plus a deterministic trigger that picks whic
 to load from the agent's own change. Design: [`docs/design/ROUTER.md`](docs/design/ROUTER.md)
 (Part A) and [`docs/design/PILOT-SKILLS.md`](docs/design/PILOT-SKILLS.md).
 
-Status: Phase 3 build. The three `SKILL.md` files carry a DRAFT banner until the owner
-line-edits and signs them off. Nothing here is installed anywhere.
+Status: Phase 4 setup. The three `SKILL.md` files were signed off by the owner on 2026-12-05
+and are frozen for evaluation. Nothing here is installed anywhere.
 
 ## Layout
 
@@ -54,7 +54,7 @@ Not run: Python 3.10 (ROUTER A10 asks for it; not installed here) and Linux 3.12
 
 ## Open items
 
-- Owner line-edit and sign-off of each `SKILL.md` (gate for Phase 4).
-- Phase 4 decisions: k, thresholds, held-out cases (in `techne-evals-private`, outside this repo).
+- Phase 4 runs: cases are being written; driver in progress.
+- Pre-registered: k = 3, A2 must beat A1 and A0 by 20 points (recorded outside this repo).
 - `--diff-algorithm=myers` has no test that fails without it (mutation check, 2026-12-05).
 - The "Not verified" items in `skills/techne-safe-migration/references/postgres-lock-levels.md` stay flagged until checked.

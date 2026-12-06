@@ -13,8 +13,6 @@ metadata:
 
 # Idempotency contract
 
-> DRAFT 0.2.0. Agent-written. The owner line-edits and signs this off before any evaluation (ROUTER A9).
-
 **The goal:** every logical request has exactly one effect, however many times it arrives.
 Retries, broker redelivery, workflow replay and double submits all deliver the same
 request more than once. Loading this skill authorizes nothing beyond ordinary code edits
